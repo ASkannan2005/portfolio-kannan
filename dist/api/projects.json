@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "title": "CLIMATE CHANGE WITH AI",
+    "description": "An advanced machine learning project that predicts climate change impacts and tracks industrial pollution. Features real-time air quality monitoring, industrial emission tracking, and a comprehensive climate dashboard with AI-driven insights for environmental sustainability.",
+    "tags": "Machine Learning,Python,AI,Climate Tech,Data Visualization,Analytics",
+    "image": "climate_ai_1.png,climate_ai_2.png,climate_ai_3.png"
+  },
+  {
+    "id": 2,
+    "title": "Netflix Content Analytics",
+    "description": "Comprehensive analysis of Netflix shows and movies. Visualized global content distribution, rating patterns, and viewer trends using Power BI.",
+    "tags": "Power BI,Analytics,Entertainment",
+    "image": "netflix.png"
+  },
+  {
+    "id": 3,
+    "title": "Retail Sales Performance",
+    "description": "Dynamic sales tracking dashboard for a multi-city retail chain. Monitors units sold, average spend, and customer demographics in real-time.",
+    "tags": "Power BI,Sales,Business Intelligence",
+    "image": "retail.png"
+  },
+  {
+    "id": 4,
+    "title": "AI-ML Virtual Internship (Google for Developers)",
+    "description": "Successfully completed a 10-week AI-ML Virtual Internship supported by Google for Developers and AICTE. Gained hands-on experience in Artificial Intelligence and Machine Learning concepts.",
+    "tags": "AI-ML,Machine Learning,Google,AICTE",
+    "image": "internship.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Web Development Internship (Merida Tech Minds)",
+    "description": "Completed a professional internship training in Web Development at Merida Tech Minds (OPC) Pvt. Ltd. Gained practical experience in building responsive web applications and modern frontend technologies.",
+    "tags": "Web Development,React,JavaScript,Frontend",
+    "image": "merida_web_dev.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Trendify Toys Shop",
+    "description": "A full-stack MERN (MongoDB, Express, React, Node.js) e-commerce application for a toy store. Features include product browsing, shopping cart, and a sleek user interface.",
+    "tags": "MERN Stack,MongoDB,Express,React,Node.js,E-commerce",
+    "image": "trendify.png"
+  },
+  {
+    "id": 7,
+    "title": "Loan Prediction and Analysis",
+    "description": "A Python full-stack application for business funding analysis and loan eligibility prediction. Features AI-powered recommendations, risk factor assessment, and bank eligibility analysis.",
+    "tags": "Python,Full Stack,Data Analysis,AI,Machine Learning",
+    "image": "loan_prediction_1.png,loan_prediction_2.png"
+  }
+]

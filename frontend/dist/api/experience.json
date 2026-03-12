@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Data Analytics Practitioner",
+    "company": "Climate Solutions Initiative",
+    "duration": "2025 - Present",
+    "description": "Developing end-to-end analytics pipelines for climate change monitoring. Built interactive Power BI dashboards that visualize emission patterns and predictive air quality models using Python and SQL."
+  },
+  {
+    "id": 2,
+    "title": "Web Development Intern",
+    "company": "Merida Tech Minds (OPC) Pvt. Ltd",
+    "duration": "Dec 2025 - Jan 2026",
+    "description": "Successfully completed intensive training in Web Development. Gained practical knowledge in building modern, responsive user interfaces and backend integration."
+  },
+  {
+    "id": 3,
+    "title": "NCC Air Wing Cadet",
+    "company": "National Cadet Corps",
+    "duration": "Extra",
+    "description": "Trained in basic aviation, drills, leadership, and teamwork. Cultivated discipline and strong collaborative skills."
+  }
+]

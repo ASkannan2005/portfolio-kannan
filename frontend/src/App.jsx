@@ -27,11 +27,12 @@ function App() {
 
         const fetchData = async () => {
             try {
+                // Fetching from local static JSON files for static hosting (GitHub Pages / Netlify)
                 const [profileRes, skillsRes, projectsRes, expRes] = await Promise.all([
-                    axios.get('/api/profile'),
-                    axios.get('/api/skills'),
-                    axios.get('/api/projects'),
-                    axios.get('/api/experience')
+                    axios.get('./api/profile.json'),
+                    axios.get('./api/skills.json'),
+                    axios.get('./api/projects.json'),
+                    axios.get('./api/experience.json')
                 ]);
                 setProfile(profileRes.data);
                 setSkills(skillsRes.data);

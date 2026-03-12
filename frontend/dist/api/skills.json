@@ -1,0 +1,14 @@
+[
+  {"id": 1, "category": "Data & Analytics", "name": "Data Analysis"},
+  {"id": 2, "category": "Data & Analytics", "name": "Data Visualization"},
+  {"id": 3, "category": "Data & Analytics", "name": "Power BI"},
+  {"id": 4, "category": "Data & Analytics", "name": "SQL"},
+  {"id": 5, "category": "Cloud & ML", "name": "Cloud Computing"},
+  {"id": 6, "category": "Cloud & ML", "name": "Machine Learning"},
+  {"id": 7, "category": "Cloud & ML", "name": "Python"},
+  {"id": 8, "category": "Cloud & ML", "name": "SQL"},
+  {"id": 9, "category": "UI/UX", "name": "Figma"},
+  {"id": 10, "category": "UI/UX", "name": "Canva"},
+  {"id": 11, "category": "UI/UX", "name": "Responsive Web Design"},
+  {"id": 12, "category": "UI/UX", "name": "React / CSS / JS"}
+]
